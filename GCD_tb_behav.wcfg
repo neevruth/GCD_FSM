@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="GCD_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="GCD_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="253.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="756.001 ns"></ZoomEndTime>
+      <Cursor1Time time="62.682 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="94"></NameColumnWidth>
+      <ValueColumnWidth column_width="84"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="14" />
+   <wvobject fp_name="/GCD_tb/data_in" type="array">
+      <obj_property name="ElementShortName">data_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">data_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/GCD_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/GCD_tb/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/GCD_tb/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/GCD_tb/A" type="array">
+      <obj_property name="ElementShortName">A[15:0]</obj_property>
+      <obj_property name="ObjectShortName">A[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/GCD_tb/B" type="array">
+      <obj_property name="ElementShortName">B[15:0]</obj_property>
+      <obj_property name="ObjectShortName">B[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/GCD_tb/lda" type="logic">
+      <obj_property name="ElementShortName">lda</obj_property>
+      <obj_property name="ObjectShortName">lda</obj_property>
+   </wvobject>
+   <wvobject fp_name="/GCD_tb/ldb" type="logic">
+      <obj_property name="ElementShortName">ldb</obj_property>
+      <obj_property name="ObjectShortName">ldb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/GCD_tb/sel1" type="logic">
+      <obj_property name="ElementShortName">sel1</obj_property>
+      <obj_property name="ObjectShortName">sel1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/GCD_tb/sel2" type="logic">
+      <obj_property name="ElementShortName">sel2</obj_property>
+      <obj_property name="ObjectShortName">sel2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/GCD_tb/sel_in" type="logic">
+      <obj_property name="ElementShortName">sel_in</obj_property>
+      <obj_property name="ObjectShortName">sel_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/GCD_tb/lt" type="logic">
+      <obj_property name="ElementShortName">lt</obj_property>
+      <obj_property name="ObjectShortName">lt</obj_property>
+   </wvobject>
+   <wvobject fp_name="/GCD_tb/gt" type="logic">
+      <obj_property name="ElementShortName">gt</obj_property>
+      <obj_property name="ObjectShortName">gt</obj_property>
+   </wvobject>
+   <wvobject fp_name="/GCD_tb/eq" type="logic">
+      <obj_property name="ElementShortName">eq</obj_property>
+      <obj_property name="ObjectShortName">eq</obj_property>
+   </wvobject>
+</wave_config>
